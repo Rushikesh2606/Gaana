@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MusicFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        >
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="25dp"
+            android:layout_marginTop="50dp"
+            android:fontFamily="@font/autour_one"
+            android:text="Enjoy Music ....."
+            android:textColor="#FF0057"
+            android:textSize="20sp"
+            android:textStyle="italic" />
+
+        <ImageView
+            android:layout_width="370dp"
+            android:layout_height="250dp"
+            android:id="@+id/ivMusicBannerMusic"
+            android:src="@drawable/mera_yarr_song_banner"
+            android:layout_gravity="center"
+            android:scaleType="centerCrop"
+            android:layout_marginTop="30dp"
+
+            />
+        
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/tvMusicNameMusic"
+                android:text="Mera Yaar ('From Bhaag Milkha Bhaag')"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#FF0056"
+                android:layout_marginTop="20dp"
+               android:gravity="center"
+                />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="3"
+                    >
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/tvMusicStartTime"
+                        android:text="0.00"
+                        android:layout_weight="0.30"
+                        android:layout_marginLeft="20dp"
+                        android:textColor="@color/black"
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:layout_marginTop="18dp"
+                        />
+                    <SeekBar
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/sbMusicToatl"
+                        android:layout_weight="2"
+                        android:layout_marginTop="20dp"
+
+                        />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/tvMusicTotalTime"
+                        android:text="5.44"
+                        android:layout_weight="0.30"
+                        android:layout_marginRight="-30dp"
+                        android:layout_marginTop="18dp"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"/>
+                </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="5"
+            android:layout_marginTop="20dp"
+            >
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:id="@+id/ivMusicPreviousSong"
+                android:layout_weight="1"
+                android:src="@drawable/icon_previous"
+                />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="30dp"
+                android:id="@+id/ivMusicBackSkipSong"
+                android:layout_weight="1"
+                android:src="@drawable/icon_back_song"
+                android:layout_marginTop="10dp"
+                />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:id="@+id/ivMusicPlaySong"
+                android:layout_weight="1"
+                android:src="@drawable/icon_play"
+                />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="30dp"
+                android:id="@+id/ivMusicForwordSkipSong"
+                android:layout_weight="1"
+                android:src="@drawable/icon_forword_song"
+                android:layout_marginTop="10dp"
+                />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:id="@+id/ivMusicNextSong"
+                android:layout_weight="1"
+                android:src="@drawable/icon_next"
+                />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3"
+            android:layout_marginTop="50dp"
+            >
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:id="@+id/ivMusicShareSong"
+                android:src="@drawable/icon_share"
+                android:layout_weight="1"
+                />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:id="@+id/ivMusicLikeSong"
+                android:src="@drawable/icon_beforefavorite"
+                android:layout_weight="1"
+                />
+
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:id="@+id/ivMusicDownloadSong"
+                android:src="@drawable/icon_download"
+                android:layout_weight="1"
+                />
+
+
+        </LinearLayout>
+            
+
+
+    </LinearLayout>
+
+
+</FrameLayout>

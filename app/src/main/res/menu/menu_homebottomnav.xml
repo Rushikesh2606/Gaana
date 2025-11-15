@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menuHomebottomnavMusic"
+        android:title="Music"
+        android:icon="@drawable/icon_music"
+        />
+
+    <item
+        android:id="@+id/menuHomebottomnavSearch"
+        android:title="Search"
+        android:icon="@drawable/icon_search"/>
+
+    <item
+        android:id="@+id/menuHomebottomnavFavorite"
+        android:title="Like"
+        android:icon="@drawable/icon_favorite"
+        />
+
+    <item
+        android:id="@+id/menuHomebottomnavDownload"
+        android:title="Download"
+        android:icon="@drawable/icon_download"
+        />
+
+
+
+
+
+
+</menu>
